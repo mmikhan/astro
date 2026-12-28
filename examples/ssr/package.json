@@ -17,6 +17,6 @@
     "@astrojs/node": "^11.2.2",
     "@astrojs/svelte": "^9.1.7",
     "astro": "^7.5.3",
-    "svelte": "^5.60.2"
+    "svelte": "^5.63.0"
   }
 }
