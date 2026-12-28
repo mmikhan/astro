@@ -1,0 +1,12 @@
+{
+  "name": "repro",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "astro": "7.5.3",
+    "@astrojs/cloudflare": "15.0.0"
+  },
+  "scripts": {
+    "dev": "astro dev"
+  }
+}
